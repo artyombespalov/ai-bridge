@@ -1,5 +1,9 @@
 # AI Browser Bridge
 
+> **Fork** of [legisus/ai-bridge](https://github.com/legisus/ai-bridge) that adds screen recording and
+> Google Meet calls → Telegram with a summary (macOS). The upstream `.dmg` does not contain it: build from this repo.
+> **Инструкция на русском: [docs/MEETINGS-RU.md](docs/MEETINGS-RU.md).**
+
 A minimal, open-source bridge that lets an **AI coding agent** (Claude Code, or any local
 tool that can run a shell command) drive **your real, logged-in browser** — safely, on
 localhost, with no cloud in the loop.
@@ -73,7 +77,7 @@ on the same page: [Binary install](docs/INSTALL.md#binary-install-no-nodejs).
 
 1. **Server** (Node ≥ 18):
    ```bash
-   git clone https://github.com/legisus/ai-bridge.git && cd ai-bridge
+   git clone https://github.com/artyombespalov/ai-bridge.git && cd ai-bridge
    npm install
    npm start          # generates ~/.ai-browser-bridge/token on first run (chmod 600)
    ```
